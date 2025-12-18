@@ -1,0 +1,159 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Roboto:wght@400;700&display=swap');
+
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+    /* background-color: beige; */
+    color: #333;
+    /* color: bisque; */
+    line-height: 1.6;
+}
+
+header {
+    text-align: center;
+    padding: 20px;
+    background-image: linear-gradient(to bottom, white, bisque);
+    border-bottom: 3px solid blanchedalmond;
+}
+
+header h1 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 3rem;
+    margin: 0;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+nav {
+    background-color: #333;
+    padding: 10px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 20px;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #a2a6af;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px;
+    overflow: hidden;
+}
+
+main {
+    float: left;
+    width: 65%;
+    padding-right: 2%;
+}
+
+aside {
+    float: right;
+    width: 30%;
+    padding: 15px;
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    margin-top: 10px;
+    box-sizing: border-box;
+}
+
+
+footer {
+    font-size: 90%;
+    text-align: center;
+    background: linear-gradient(to top, white, bisque);
+    color: #333;
+    padding: 20px 0;
+    margin-top: 20px;
+    /* border-top: 1px solid blanchedalmond; */
+}
+
+
+.floated-img {
+    float: left;
+    margin: 0 20px 10px 0;
+    border: 1px solid #a8a8a8;
+    padding: 2px;
+    background-color: #fff;
+    width: 75%;
+}
+
+.gallery-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.gallery-grid img {
+    flex: 1 1 calc(33.333% - 15px);
+    width: 45%;
+    border: 1px solid #ccc;
+    transition: transform 0.3s;
+}
+
+.gallery-grid img:hover {
+    transform: scale(1.05);
+}
+
+.sidebar-list {
+    padding-left: 20px;
+}
+
+.sidebar-list li {
+    margin-bottom: 10px;
+}
+
+.sidebar-list a {
+    color: #d40000;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.sidebar-list a:hover {
+    text-decoration: underline;
+}
+
+h2 {
+    font-family: 'Oswald', sans-serif;
+    color: #d40000;
+    border-bottom: 2px solid #333;
+}
+
+h3 {
+    font-family: 'Oswald', sans-serif;
+    margin-top: 0;
+}
+
+footer p {
+    margin: 0;
+    font-size: 0.9rem;
+}
+
+.clearfix::after {
+    content: "";
+    clear: both;
+    display: table;
+}
